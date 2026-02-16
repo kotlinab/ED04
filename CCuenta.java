@@ -3,7 +3,7 @@ package cuentas;
 /**
  * Clase que representa una cuenta bancaria y permite realizar operaciones básicas 
  * como ingresos, retiros y consulta de saldo.
- * * @author Tu Nombre o Nombre de la Empresa
+ * * @author Marcos González Torres
  * @version 1.0
  */
 public class CCuenta {
