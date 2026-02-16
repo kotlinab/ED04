@@ -7,7 +7,7 @@ package cuentas;
  * Esta clase contiene el punto de entrada del programa y coordina las
  * llamadas a los métodos de gestión de cuentas.
  * </p>
- * * @author Tu Nombre
+ * * @author Marcos González Torresá
  * @version 1.0
  */
 public class Main {
